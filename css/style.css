@@ -1,0 +1,40 @@
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: 'Lato', sans-serif;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+        }
+
+        .body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #143234;
+        }
+
+        .input-text-field {
+            width: 220px;
+            height: 30px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            padding: 5px;
+        }
+
+        .button {
+            width: 100px;
+            height: 35px;
+            border-radius: 5px;
+            border: none;
+            background-color: #f76110;
+            color: white;
+            cursor: pointer;
+            margin: 10px;
+        }
+
+        .form-group {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }

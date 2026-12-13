@@ -5,7 +5,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Form</title>
+    <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;500;700&display=swap" rel="stylesheet">
+
     <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: 'Lato', sans-serif;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+        }
+
+        .body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #143234;
+        }
+
         .input-text-field {
             width: 220px;
             height: 30px;
@@ -34,10 +56,10 @@
 </head>
 
 <body>
-    <div style="  display:flex; flex-direction: column; justify-content: center; align-items: center;">
-        <h1>HTML FORM</h1>
+    <div class="body">
+        <h1 style="color: white; font: bold 50px Lato;">LOGIN FORM</h1>
         <div
-            style="display: flex;justify-content: center;background: #c8a3a3; align-items: center;height: 600px; width: 400px; border-radius: 12px;  padding: 20px; box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);">
+            style="display: flex;justify-content: center;background: #c8a3a3; align-items: center;height: 600px; width: 400px; border-radius: 12px;">
             <form action="">
                 <div class="form-group">
                     <label for="fullname">FullName:</label>
