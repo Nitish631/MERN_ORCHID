@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glassmorphism Form</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+        }
+
+        /* Main container */
+        .container {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 25px 15px;
+        }
+
+        h1 {
+            color: #ffffff;
+            margin-bottom: 25px;
+        }
+
+        /* Glass container */
+        .form-container {
+            width: 500px;
+            max-width: 100%;
+            padding: 35px;
+            border-radius: 20px;
+
+            background: rgba(255, 255, 255, 0.10);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Form fields alignment */
+        .form-group {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 18px;
+        }
+
+        label {
+            color: #eafaff;
+            font-weight: 600;
+        }
+
+        /* Input fields */
+        .input-text-field {
+            width: 250px;
+            max-width: 100%;
+            height: 38px;
+            padding: 8px 12px;
+
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.25);
+
+            background: rgba(255, 255, 255, 0.08);
+            color: white;
+            outline: none;
+        }
+
+        .input-text-field::placeholder {
+            color: rgba(255, 255, 255, 0.65);
+        }
+
+        .input-text-field:focus {
+            border-color: #00d4ff;
+            background: rgba(0, 212, 255, 0.10);
+        }
+
+        select option {
+            color: black;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 70px;
+        }
+
+        /* Radio and checkbox alignment */
+        .radio-group,
+        .checkbox-group {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .radio-group label,
+        .checkbox-group label {
+            font-weight: normal;
+        }
+
+        /* Buttons */
+        .button {
+            width: 110px;
+            height: 40px;
+            border-radius: 8px;
+
+            background: rgba(255, 255, 255, 0.12);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            color: white;
+
+            font-weight: bold;
+            cursor: pointer;
+            margin: 10px;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background: rgba(0, 212, 255, 0.2);
+            transform: translateY(-2px);
+        }
+
+        button[type="submit"] {
+            background: linear-gradient(135deg, #00b4db, #0083b0);
+            border: none;
+        }
+
+        button[type="submit"]:hover {
+            background: linear-gradient(135deg, #00d4ff, #0096c7);
+        }
+
+        /* Responsive design */
+        @media (max-width: 550px) {
+            .form-container {
+                padding: 20px;
+            }
+
+            .form-group {
+                flex-wrap: wrap;
+            }
+
+            .input-text-field {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>HTML FORM</h1>
+
+        <div class="form-container">
+
+            <form action="">
+
+                <div class="form-group">
+                    <label for="fullname">FullName:</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="fullname" class="input-text-field">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="email" class="input-text-field">
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" placeholder="password"
+                        class="input-text-field">
+                </div>
+
+                <div class="form-group">
+                    <label for="age">Age:</label>
+                    <input type="number" id="age" name="age" placeholder="age" min="0" max="120"
+                        class="input-text-field">
+                </div>
+
+                <div class="form-group">
+                    <label>Gender:</label>
+
+                    <div class="radio-group">
+                        <input type="radio" id="gender-male" name="gender" value="male">
+                        <label for="gender-male">Male</label>
+
+                        <input type="radio" id="gender-female" name="gender" value="female">
+                        <label for="gender-female">Female</label>
+
+                        <input type="radio" id="gender-other" name="gender" value="other">
+                        <label for="gender-other">Others</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="country">Country:</label>
+
+                    <select id="country" name="country" class="input-text-field">
+                        <option value="">Select Country</option>
+                        <option value="Nepal">Nepal</option>
+                        <option value="India">India</option>
+                        <option value="USA">USA</option>
+                        <option value="UK">UK</option>
+                        <option value="Canada">Canada</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Hobbies:</label>
+
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="football" name="hobbies" value="football">
+                        <label for="football">Football</label>
+
+                        <input type="checkbox" id="cricket" name="hobbies" value="cricket">
+                        <label for="cricket">Cricket</label>
+
+                        <input type="checkbox" id="reading" name="hobbies" value="reading">
+                        <label for="reading">Reading</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="file">Upload File:</label>
+                    <input type="file" id="file" name="file" class="input-text-field">
+                </div>
+
+                <div class="form-group">
+                    <label for="remark">Remark:</label>
+                    <textarea id="remark" name="remark" placeholder="Enter your remarks here..."
+                        class="input-text-field"></textarea>
+                </div>
+
+                <div style="text-align: center;">
+                    <button type="submit" class="button">Submit</button>
+                    <button type="reset" class="button">Reset</button>
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

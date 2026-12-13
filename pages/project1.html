@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DEFAULT</title>
+    <style>
+        .rectangle {
+            width: 600px;
+            height: 100px;
+            background-color: rgb(100, 31, 4);
+            border: 1px solid rgb(36, 220, 240);
+            border-radius: 12px;
+        }
+
+        .nav-link {
+            color: rgb(0, 251, 255);
+            text-decoration: none;
+            font-size: 25px;
+        }
+
+        .floating-btn {
+            position: fixed;
+            right: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+
+            padding: 15px;
+            background-color: rgb(100, 31, 4);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            z-index: 1000;
+        }
+    </style>
+</head>
+
+<body>
+
+<a href="#upsection"><button class="floating-btn"><div style="height: 10;width: 10;">↑</div></button></a>
+    <div
+        style="width: 100%; display: flex;flex-direction: column; justify-content: space-between; align-items: center;">
+        <div id="upsection" style=" margin-top: 70px; display:flex; justify-content: center;">
+            <div class="rectangle" style="display:flex; justify-content: space-around; align-items: center;">
+                <a href="#home" style="text-decoration: none;">
+                    <h4 class="nav-link">HOME</h4>
+                </a>
+                <a href="#contact" style="text-decoration: none;">
+                    <h4 class="nav-link">CONTACT</h4>
+                </a>
+                <a href="#about" style="text-decoration: none;">
+                    <h4 class="nav-link">ABOUT</h4>
+                </a>
+            </div>
+        </div>
+        <div
+            style="width: 700px; display:flex; flex-direction: column; justify-content: center; margin-top: 70px; align-items: center;">
+            <div
+                style="margin:10px; border-radius: 10px; display: flex;justify-content: center; align-items: center; flex-direction: column;">
+                <img style="border-radius: 10px;" src="/assets/images.jpg" alt="Your Image">
+            </div>
+            <div>
+                <p style="text-align: justify;">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Reprehenderit
+                    hic
+                    accusamus illum error impedit
+                    at reiciendis, odit, laudantium iste alias voluptatem excepturi, vero accusantium natus debitis quod
+                    quos autem sapiente explicabo voluptates consequuntur corrupti. Ex, possimus dicta quos nulla
+                    inventore,
+                    expedita ipsa aspernatur fuga optio sit, quae repellat illum quod blanditiis repudiandae atque?
+                    Vitae
+                    reiciendis adipisci commodi, eos odio accusantium nesciunt dicta ab magni? Quidem quae illum eveniet
+                    voluptates necessitatibus doloribus dolor sed at ratione corporis ex omnis ipsam soluta aperiam quis
+                    saepe nobis unde earum aliquid optio sequi laboriosam quia, voluptatum nihil. Unde quas illo autem
+                    molestiae aliquam rerum, nihil blanditiis praesentium minima ex cumque perferendis aliquid
+                    voluptate,
+                    asperiores libero. Magnam fugit cupiditate unde aliquam aperiam nulla numquam id a quae neque ipsam
+                    reiciendis maxime inventore vel, nostrum praesentium? Dolorum porro, explicabo officia, iusto qui
+                    aperiam quidem numquam ratione, nihil inventore delectus temporibus quo recusandae deserunt
+                    architecto
+                    modi voluptatum impedit nesciunt eaque adipisci accusantium illo eum? Totam quibusdam doloremque
+                    harum
+                    nemo quas dolorum quaerat vitae aperiam? Qui ullam vero fugit corporis hic cupiditate expedita porro
+                    ipsam ad dolore perspiciatis doloribus odio molestias autem sunt dolorem, deserunt quisquam at
+                    maxime.
+                    Delectus, nostrum consequatur. Quaerat fugit labore, praesentium provident eos incidunt.</p>
+            </div>
+            <div>
+                <h1 id="home" style="margin-top: 150px; text-align: center;font-size: 50px; color: rgb(84, 27, 7);">
+                    WELCOME
+                    TO HOME</h1>
+            </div>
+            <div
+                style="margin:10px; border-radius: 10px; display: flex;justify-content: center; align-items: center; flex-direction: column;">
+                <img style="border-radius: 10px;" src="/assets/images (1).jpg" alt="Your Image">
+            </div>
+            <div>
+                <h1 id="contact" style="margin-top: 150px; text-align: center;font-size: 50px; color: rgb(84, 27, 7);">
+                    CONTACT US</h1>
+                <table border="1"
+                    style="width: 100%;height: 150px; margin: 20px; font-size: 20px; border-collapse: collapse; text-align: left;">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Phone</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Nitish Kumar Rajbanshi</td>
+                            <td>nitishrajbanshi33@gmail.com</td>
+                            <td>9876543210</td>
+                        </tr>
+                        <tr>
+                            <td>Sunil Acharya</td>
+                            <td>sunilacharya@gmail.com</td>
+                            <td>9876543210</td>
+                        </tr>
+                        <tr>
+                            <td>Aakriti Chaulagain</td>
+                            <td>aakritichaulagain@gmail.com</td>
+                            <td>9876543210</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="3" style="text-align: center;">&copy; 2023 Your Company. All rights reserved.
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+            <div>
+                <h1 id="about" style="margin-top: 150px; text-align: center;font-size: 50px; color: rgb(84, 27, 7);">
+                    ABOUT US</h1>
+
+                <div>
+                    <p style="text-align: justify; font-size: 18px; line-height: 1.7;">
+                        We are a team of three students working on an innovative
+                        project called <b>Palm Payment</b>. Our project aims to
+                        explore a secure and convenient biometric payment system
+                        that uses the unique vein patterns of a person's palm for
+                        user authentication. The primary objective is to improve
+                        payment security by reducing the risks associated with
+                        traditional authentication methods and preventing
+                        unauthorized use of biometric information. We are
+                        particularly focused on protecting users' sensitive
+                        biometric data and ensuring that it cannot be accessed,
+                        copied, or misused by unauthorized devices. Through this
+                        project, we aim to understand and develop a privacy-focused
+                        approach to biometric authentication and digital payments.
+
+                        <br><br>
+
+                        This project is developed by three team members:
+                        <b>Nitish Kumar Rajbanshi</b>, <b>Sunil Acharya</b>,
+                        and <b>Aakriti Chaulagain</b>. Together, we are exploring
+                        the integration of biometric technology, hardware, and
+                        software to develop a more secure and reliable payment
+                        solution.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
